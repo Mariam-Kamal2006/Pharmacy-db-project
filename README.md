@@ -13,7 +13,7 @@ suppliers, customers, employees, sales, and purchases.
 8 tables: CATEGORY, MEDICINE, SUPPLIER, CUSTOMER, EMPLOYEE, SALE,
 SALE_DETAILS, PURCHASE.
 
-ERD (Chen notation): see [`docs/Pharmacy_ERD.drawio`](https://drive.google.com/file/d/10Pzeclw3askxvjWt_XtDpxtHVnEyXN0t/view?usp=sharing)
+ERD (Chen notation): see [`docs/Pharmacy_ERD.drawio`](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=modern&highlight=0000ff&edit=_blank&layers=1&nav=1&title=pharmacy.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D10Pzeclw3askxvjWt_XtDpxtHVnEyXN0t%26export%3Ddownload))
 Normalization:see[`docs/Pharmacy_Normalization.drawio`](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=modern&highlight=0000ff&edit=_blank&layers=1&nav=1&title=pharmacy.drawio&page-id=AXaDolZhdy9p9o-NNdDe&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D10Pzeclw3askxvjWt_XtDpxtHVnEyXN0t%26export%3Ddownload)
 ## Project Structure
 - `docs/` : ERD and normalization documents
