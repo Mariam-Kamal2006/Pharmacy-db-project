@@ -1,1 +1,37 @@
-# Pharmacy-db-project
+# Pharmacy Management System (Oracle Database Project)
+
+A university database project that models a pharmacy: medicines, categories,
+suppliers, customers, employees, sales, and purchases.
+
+## Tech Stack
+- Oracle Database
+- Oracle SQL Developer (SQL & PL/SQL)
+- Oracle Forms & Reports Builder (GUI)
+- draw.io (ERD)
+
+## Database Design
+8 tables: CATEGORY, MEDICINE, SUPPLIER, CUSTOMER, EMPLOYEE, SALE,
+SALE_DETAILS, PURCHASE.
+
+ERD (Chen notation): see [`docs/Pharmacy_ERD.png`](https://app.diagrams.net/#G10Pzeclw3askxvjWt_XtDpxtHVnEyXN0t#%7B%22pageId%22%3A%225N6Fff3oLlcyGqWmHGjM%22%7D)
+
+## Project Structure
+- `docs/` : ERD and normalization documents
+- `sql/` : table creation, sample data, views, procedures, functions, triggers
+- `forms/` : Oracle Forms files (.fmb)
+- `reports/` : Oracle Reports files (.rdf)
+
+## Progress
+- [x] ERD
+- [ ] Normalization
+- [ ] Tables, constraints, and sample data
+- [ ] Views, procedures, functions, triggers
+- [ ] Forms and reports
+
+## How to Run
+1. Create a user/schema for the project in Oracle.
+2. Run the files in `sql/` in numbered order (`01_create_tables.sql`, ...).
+3. Open the forms and reports and update the database connection.
+
+## Author
+Mariam Kamal
