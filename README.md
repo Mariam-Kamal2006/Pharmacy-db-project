@@ -14,6 +14,8 @@ suppliers, customers, employees, sales, and purchases.
 SALE_DETAILS, PURCHASE.
 
 ERD (Chen notation): see [`docs/Pharmacy_ERD.drawio`](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=modern&highlight=0000ff&edit=_blank&layers=1&nav=1&title=pharmacy.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D10Pzeclw3askxvjWt_XtDpxtHVnEyXN0t%26export%3Ddownload)
+Normalization:see [`docs/Pharmacy_Normalization.drawio`](https://app.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=modern&highlight=0000ff&edit=_blank&layers=1&nav=1&page-id=AXaDolZhdy9p9o-NNdDe&dark=auto#HMariam-Kamal2006%2FPharmacy-db-project%2Fmain%2FNormalizationDiagram.drawio.png)
+
 ## Project Structure
 - `docs/` : ERD and normalization documents
 - `sql/` : table creation, sample data, views, procedures, functions, triggers
