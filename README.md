@@ -129,9 +129,13 @@ PharmacyManagementSystem/
 ├── pom.xml
 ├── README.md
 └── database/
-    └── create_tables.sql
+│    └── create_tables.sql
+│
+└──diagrams
+│    ├──NormalizationDiagram.drawio.png
+│    └── pharmacy-ERD.drawio.png
+└── README.md
 ```
-
 *The structure above is a general project layout. Adjust it to match the actual folders and package names.*
 
 ##  Data Integrity
